@@ -3,7 +3,7 @@ aws_dbt_snowflake_project:
     dev:
       account: TJKYJYC-ST07494
       database: AIRBNB
-      password: 'Harshitarora1410'
+      password: 'xxxxxxx'
       role: ACCOUNTADMIN
       schema: DBT_SCHEMA
       threads: 1
